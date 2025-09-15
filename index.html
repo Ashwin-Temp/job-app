@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Job Application - Registration Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Job Application Form</h1>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="fullName">Full name *</label><br>
+      <input type="text" id="fullName" name="fullName" required maxlength="100" placeholder="Full Name"><br><br>
+
+      <label for="email">Email *</label><br>
+      <input type="email" id="email" name="email" required placeholder="Enter email"><br><br>
+
+      <label for="phone">Phone *</label><br>
+      <input type="tel" id="phone" name="phone" required placeholder="Enter phonenumber" pattern="[+0-9\- ]{7,20}"><br><br>
+
+      <label for="address">Address</label><br>
+      <input type="text" id="address" name="address" maxlength="200" placeholder="Street, City, State, ZIP"><br><br>
+
+      <label for="dob">Date of birth</label><br>
+      <input type="date" id="dob" name="dob"><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Position & Availability</legend>
+
+      <label for="position">Position applying for *</label><br>
+      <select id="position" name="position" required>
+        <option value="">Select position</option>
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Full Stack Developer</option>
+        <option>Data Scientist</option>
+        <option>DevOps Engineer</option>
+        <option>Other</option>
+      </select><br><br>
+
+      <label for="startDate">Available to start</label><br>
+      <input type="date" id="startDate" name="startDate"><br><br>
+
+      <label for="salary">Expected salary (monthly)</label><br>
+      <input type="number" id="salary" name="salary" min="0" step="100" placeholder="e.x 30000"><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Education & Experience</legend>
+
+      <label for="highestEducation">Highest education</label><br>
+      <input type="text" id="highestEducation" name="highestEducation" maxlength="100" placeholder="e.x B.Tech Computer Science"><br><br>
+
+      <label for="experienceYears">Years of professional experience</label><br>
+      <input type="number" id="experienceYears" name="experienceYears" min="0" max="50"><br><br>
+
+      
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+  <legend>Skills & Links</legend>
+  <p>Skills:</p>
+  <div class="skills-container">
+    <div class="skill-item">
+      <input type="checkbox" id="skill_js" name="skills[]" value="JavaScript">
+      <label for="skill_js">JavaScript</label>
+    </div>
+
+    <div class="skill-item">
+      <input type="checkbox" id="skill_python" name="skills[]" value="Python">
+      <label for="skill_python">Python</label>
+    </div>
+
+    <div class="skill-item">
+      <input type="checkbox" id="skill_java" name="skills[]" value="Java">
+      <label for="skill_java">Java</label>
+    </div>
+
+    <div class="skill-item">
+      <input type="checkbox" id="skill_react" name="skills[]" value="React">
+      <label for="skill_react">React</label>
+    </div>
+
+    <div class="skill-item">
+      <input type="checkbox" id="skill_node" name="skills[]" value="Node.js">
+      <label for="skill_node">Node.js</label>
+    </div>
+  </div>
+
+  <label for="portfolio">Portfolio / GitHub link</label><br>
+  <input type="url" id="portfolio" name="portfolio" placeholder="https://github.com/yourname"><br>
+</fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Attachments</legend>
+
+      <label for="resume">Upload resume*</label><br>
+      <input type="file" id="resume" name="resume" required accept=".pdf,.doc,.docx"><br><br>
+
+      <label for="coverLetter">Cover letter</label><br>
+      <textarea id="coverLetter" name="coverLetter" rows="6" cols="40" maxlength="3000" placeholder="Optional cover letter"></textarea>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Confirmation</legend>
+
+      <div class="confirm">
+        <input type="checkbox" id="agree" name="agree" required>
+      <label for="agree">I confirm that the information provided is accurate and I agree to be contacted regarding this application. *</label><br>
+      </div>
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Submit Application</button>
+  </form>
+
+  <p><small>Fields marked with * are required.</small></p>
+</body>
+</html>
